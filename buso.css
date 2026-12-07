@@ -1,0 +1,64 @@
+body{
+    background-color: #fff5e8;
+    font-size: 15px;
+    margin: 0 auto;
+    max-width: 800px;
+    text-align: justify;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "header" 
+    "section"
+    "footer";
+}
+
+header{
+    grid-area: header;
+}
+
+section{
+    grid-area: section;
+}
+
+footer{
+    grid-area: footer;
+}
+
+h1,
+h2{
+    font-size: 24px;
+    font-weight: bolder;
+    color: orangered;
+}
+
+ul li{
+    list-style-image: url("img/jel.png");
+}
+
+header img{
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#kep1{
+    min-width: 300px;
+    float: left;
+    padding: 10px;
+    width: 25%;
+    margin-right: 10px ;
+}
+
+#kep2{
+    min-width: 300px;
+    float: right;
+    width: 25%;
+    margin-left: 10px ;
+}
+
+
+
